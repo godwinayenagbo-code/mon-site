@@ -1,0 +1,35 @@
+body {
+	background: #111;
+	color: white;
+	font-family: Arial;
+	text-align: center;
+	margin-top: 100px;
+}
+
+.container{
+	background: #222;
+	padding: 10px;
+	border-radius: 15px;
+	display: inline;
+}
+
+
+input {
+	padding: 10px;
+	font-size: 18px;
+	widith: 100px; 
+	text-align: center;
+}
+
+
+button {
+	padding: 10px;
+	font-size: 16px;
+	margin-top: 10px;
+	cursor: pointer;
+}
+
+#message {
+	margin-top: 20px;
+	font-size: 20px; 
+} 
